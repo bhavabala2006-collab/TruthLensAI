@@ -1,0 +1,26 @@
+TRUTHLENSAI - MODEL COMPARISON REPORT
+
+Dataset:
+Training Images: 1066
+Testing Images: 989
+
+MODEL RESULTS
+
+V1 - Custom CNN
+Accuracy: 79.98%
+
+V2 - Improved CNN
+Accuracy: 75.94%
+
+V3 - ResNet18 Transfer Learning
+Accuracy: 81.70%
+
+BEST MODEL:
+V3 - ResNet18
+
+Best Test Accuracy: 81.70%
+
+Conclusion:
+V3 achieved the highest test accuracy among the
+three evaluated models. Further testing on independent
+datasets is needed before real-world use.

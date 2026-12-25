@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+.DS_Store
+dataset/
+app_backup.py
+app_v3_backup.py
